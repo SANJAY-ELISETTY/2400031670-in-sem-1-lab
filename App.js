@@ -1,3 +1,1 @@
-function greet() {
-  console.log('Hello from Bob');
-}
+function greet() {\n  console.log('Hello from Alice');\n}
