@@ -1,1 +1,1 @@
-function greet() {\n  console.log('Hello from main branch');\n}
+function greet() {\n  console.log('Hello from Alice');\n}
